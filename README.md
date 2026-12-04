@@ -60,7 +60,7 @@
 <p align="center">
 <table>
 <tr>
-<td width="50%" align="center">
+<td align="center">
 <h3>💻 Programming Languages</h3>
 
 <p align="center">
@@ -74,7 +74,7 @@
 
 </td>
 
-<td width="50%" align="center">
+<td align="center">
    <h3>📚 Frameworks & Libraries</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nodejs,matlab,npm,express" />
@@ -89,14 +89,14 @@
 
 </tr>
 <tr>
-<td width="50%" align="center">
+<td align="center">
   <h3>🗄️ Databases</h3>
     <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,postgresql" />
 <br/><br/>
 
 </td>
 
-<td width="50%" align="center">
+<td align="center">
     <h3>🧰 Tools & Platforms</h3>
   <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,gcp" />
