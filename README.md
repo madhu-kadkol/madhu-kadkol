@@ -8,7 +8,7 @@
 
 <h3>Full Stack Developer | MERN • Python • Flutter</h3>
 
-<div align="left">
+<div align="center">
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
@@ -25,7 +25,7 @@
 
 <h3>🌐 Socials</h3>
 
-<p align="left">
+<p align="center">
    <a href="https://instagram.com/madhu.kadkol">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
