@@ -1,9 +1,22 @@
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/main/profile_card_dark.svg">
-    <img alt="terminal-style profile card" src="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/main/profile_card_light.svg">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/main/profile_card_dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/main/profile_card_light.svg"
+    />
+    <img
+      alt="Madhu Kadkol - GitHub Profile Card"
+      src="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/main/profile_card_dark.svg"
+      width="100%"
+    />
   </picture>
 </p>
+
 
 <h3>Full Stack Developer | MERN • Python • Flutter</h3>
 
