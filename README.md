@@ -155,16 +155,15 @@
 
 ---
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## 🐍 Contribution Activity
+<!-- ==================== RECENT GITHUB ACTIVITY ==================== -->
+
+## 📈 Recent GitHub Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/output/snake.svg"/>
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/madhu-kadkol/madhu-kadkol/output/snake.svg" width="100%"/>
-  </picture>
+  <a href="https://github.com/madhu-kadkol">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=madhu-kadkol&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+  </a>
 </p>
 
 ---
