@@ -86,11 +86,10 @@
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Madhu-Kadkol&theme=dark&hide_border=true" alt="GitHub Streak" />
-</div>
+<h2 align="center">📊 GitHub Statistics
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=madhu-kadkol&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
