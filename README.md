@@ -156,18 +156,6 @@
 ---
 
 
-<!-- ==================== RECENT GITHUB ACTIVITY ==================== -->
-
-## 📈 Recent GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/madhu-kadkol">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=madhu-kadkol&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
-  </a>
-</p>
-
----
-
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
 ## 📊 GitHub Statistics
