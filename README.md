@@ -86,9 +86,24 @@
 
 ---
 
-<h2 align="center">📊 GitHub Statistics
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com/?user=madhu-kadkol&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+<h2 align="center">📈 GitHub Contribution Graph</h2>
+
+<p align="center">
+  <!-- GitHub-style contribution calendar (last 12 months) -->
+  <img width="100%" src="https://github-contributions-api.jogruber.de/v4/madhu-kadkol?custom=true&width=800&height=300&title=Contributions&hide_border=true&hide_total=true&format=svg" alt="GitHub Contribution Graph" />
+</p>
+
+<p align="center">
+  <!-- Alternative heatmap-style contribution chart -->
+  <img src="https://ghchart.rshah.org/madhu-kadkol" alt="Madhu's GitHub Contributions" />
 </p>
 
 ---
