@@ -110,16 +110,10 @@
 </div>
 
 ---
-<h2 align="center">📈 GitHub Profile Summary</h2>
-
-<div align="center">
-
 | ![Madhu's GitHub stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=madhu-kadkol&theme=dark) | ![Madhu's profile details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhu-kadkol&theme=dark) |
 | :-: | :-: |
 | ![Madhu's repos per language](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madhu-kadkol&theme=dark) | ![Madhu's most commit language](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=madhu-kadkol&theme=dark) |
-| ![Madhu's productive time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madhu-kadkol&theme=dark&utcOffset=5.5) | |
-
-</div>
+| ![Madhu's productive time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madhu-kadkol&theme=dark&utcOffset=5.5) | <p align="center"><img src="https://ghchart.rshah.org/madhu-kadkol" alt="Madhu's GitHub Contributions" /></p> |
 ---
 
 <h2 align="center">❤️ Support Me</h2>
