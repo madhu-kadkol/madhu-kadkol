@@ -15,9 +15,13 @@
   <img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
-    I'm a full-stack developer who loves turning ideas into smooth, functional, and visually engaging digital experiences. 
-    From sleek UIs to scalable APIs, I build digital products that feel fast, intuitive, and enjoyable.
-  </p>
+  💻 Full-stack developer building production-grade web & mobile products with the <strong>MERN stack</strong>, <strong>Python</strong>, and <strong>Flutter</strong>.
+  🎨 I turn complex problems into clean, scalable interfaces and APIs — where thoughtful design meets rock-solid engineering.
+  🚀 From pixel-perfect UIs to high-performance backends, I take products end-to-end and ship solutions that scale to real users.
+  🧩 I specialize in fast, reliable systems — optimizing performance, developer experience, and the moments that make users stay.
+  🤝 I love collaborating, mentoring, and bringing ideas to life that are as enjoyable to use as they are to build.
+  📚 Constantly leveling up across cloud, DevOps, and emerging tech to deliver measurable, lasting impact.
+</p>
 
   <p>
     <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
@@ -90,15 +94,6 @@
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com/?user=madhu-kadkol&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-<h2 align="center">📈 GitHub Contribution !!</h2>
-
-<p align="center">
-  <!-- Alternative heatmap-style contribution chart -->
-  <img src="https://ghchart.rshah.org/madhu-kadkol" alt="Madhu's GitHub Contributions" />
 </p>
 
 ---
