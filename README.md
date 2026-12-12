@@ -94,7 +94,7 @@
 
 ---
 
-<h2 align="center">📈 GitHub Contribution Graph</h2>
+<h2 align="center">📈 GitHub Contribution !!</h2>
 
 <p align="center">
   <!-- Alternative heatmap-style contribution chart -->
