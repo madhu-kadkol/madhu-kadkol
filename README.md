@@ -111,6 +111,11 @@
 | ![Madhu's productive time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=madhu-kadkol&theme=dark&utcOffset=5.5) | <p align="center"><img src="https://ghchart.rshah.org/madhu-kadkol" alt="Madhu's GitHub Contributions" /></p> |
 ---
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=madhu-kadkol&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=madhu-kadkol&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
 <h2 align="center">❤️ Support Me</h2>
 
 <div align="center">
