@@ -98,11 +98,10 @@
 
 ---
 
-<div align="center">
-  <h3>💡 Quote of the Day</h3>
-  <p><strong>"WORK HARD, PLAY HARD!!"</strong></p>
-  <p>🔥 <em>Keep coding, keep growing!</em></p>
-</div>
+<<br clear="all"/>
+<img src="assets/scribble-divider.svg" width="100%" alt=""/>
+<img src="assets/quote.svg" width="100%" alt="I'm not a psychic. I just pay attention."/>
+<br/>
 
 ---
 | ![Madhu's GitHub stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=madhu-kadkol&theme=dark) | ![Madhu's profile details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhu-kadkol&theme=dark) |
